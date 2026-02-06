@@ -1,0 +1,30 @@
+/* ===============================
+   THEME VARIABLES
+   =============================== */
+
+:root {
+    --bg: #020617;
+    --card: #0f172a;
+    --text: #ffffff;
+    --muted: #94a3b8;
+    --accent: #fb7185;
+}
+
+body[data-theme="light"] {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #020617;
+    --muted: #475569;
+    --accent: #e11d48;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
